@@ -8,7 +8,7 @@ You will create reusable dashboard components to display key performance indicat
 
 Unlike the previous exercises, which focused on data visualization and interactive tables, this exercise focuses on React component reusability, props, component composition, and dynamic styling.
 
-The concepts introduced in this exercise will help you create reusable dashboard widgets for your final project.
+The concepts introduced in this exercise can be applied to reusable components in data-driven web applications.
 
 ## 2. Learning Objectives
 
