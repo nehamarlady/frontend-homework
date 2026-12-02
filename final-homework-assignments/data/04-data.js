@@ -1,0 +1,130 @@
+const characters = [
+  {
+    id: 1,
+    name: 'Luke Skywalker',
+    height: '172',
+    birth_year: '2020-06-15',
+  },
+  {
+    id: 2,
+    name: 'C-3PO',
+    height: null,
+    birth_year: '2015-01-01',
+  },
+  {
+    id: 3,
+    name: '  R2-D2  ',
+    height: '96',
+    birth_year: '2018-03-22',
+  },
+  {
+    id: 4,
+    name: 'Darth Vader',
+    height: '-202',
+    birth_year: '2017-09-10',
+  },
+  {
+    id: 5,
+    name: 'Leia Organa',
+    height: '150',
+    birth_year: '2020-06-15',
+  },
+  {
+    id: 6,
+    name: 'Owen Lars',
+    height: '',
+    birth_year: '2016-04-18',
+  },
+  {
+    id: 7,
+    name: '  Beru Whitesun lars  ',
+    height: '165',
+    birth_year: '2017-07-25',
+  },
+  {
+    id: 8,
+    name: 'R5-D4',
+    height: '97',
+    birth_year: 'unknown',
+  },
+  {
+    id: 9,
+    name: 'Biggs Darklighter',
+    height: 'abc',
+    birth_year: '2021-02-14',
+  },
+  {
+    id: 10,
+    name: 'Obi-Wan Kenobi',
+    height: '182',
+    birth_year: '2016-11-08',
+  },
+  {
+    id: 11,
+    name: 'Anakin Skywalker',
+    height: '188',
+    birth_year: '2017-09-10',
+  },
+  {
+    id: 12,
+    name: 'Wilhuff Tarkin',
+    height: '180',
+    birth_year: 'invalid-date',
+  },
+  {
+    id: 13,
+    name: 'Chewbacca',
+    height: '228',
+    birth_year: '2015-08-20',
+  },
+  {
+    id: 14,
+    name: 'Han Solo',
+    height: 180,
+    birth_year: '2022-10-05',
+  },
+  {
+    id: 15,
+    name: '',
+    height: '173',
+    birth_year: '2023-04-17',
+  },
+  {
+    id: 16,
+    name: 'Jabba Desilijic Tiure',
+    height: '175',
+    birth_year: '2018-12-03',
+  },
+  {
+    id: 17,
+    name: 'Wedge Antilles',
+    height: ' 170 ',
+    birth_year: '2024-07-19',
+  },
+  {
+    id: 18,
+    name: 'Jek Tono Porkins',
+    height: '180',
+    birth_year: 'unknown',
+  },
+  {
+    id: 19,
+    name: 'Yoda',
+    height: '66',
+    birth_year: '2015-02-28',
+  },
+  {
+    id: 20,
+    name: 'Palpatine',
+    height: '170',
+    birth_year: '2025-12-31',
+  },
+  {
+    id: 1,
+    name: 'Luke Skywalker',
+    height: '172',
+    birth_year: '2020-06-15',
+  },
+];
+
+module.exports = characters;

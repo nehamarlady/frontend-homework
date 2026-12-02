@@ -1,0 +1,60 @@
+body {
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 1200px;
+}
+
+h1 {
+  font-weight: 700;
+}
+
+/* Dashboard cards */
+.card {
+  border-radius: 12px;
+}
+
+.card-body {
+  padding: 24px;
+}
+
+/* Data completeness progress bar */
+.progress {
+  height: 24px;
+  border-radius: 8px;
+}
+
+.progress-bar {
+  transition: width 0.3s ease;
+}
+
+/* Status badges */
+.badge {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 10px;
+}
+
+/* Responsive layout */
+@media (max-width: 575.98px) {
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .card-body {
+    padding: 16px;
+  }
+
+  .progress {
+    height: 20px;
+  }
+}
+
+/* Accessibility: respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .progress-bar {
+    transition: none;
+  }
+}
