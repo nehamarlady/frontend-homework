@@ -1,12 +1,12 @@
-# Dashboard Development — Homework Assignments
+# Frontend Development — Homework Assignments
 
 ## Overview
 
-These homework assignments are designed to help students develop the fundamental skills required to build interactive, data-driven web applications and dashboards.
+These homework assignments focus on developing fundamental skills for building interactive, data-driven web applications and dashboards.
 
-The exercises introduce students to data visualization, interactive data tables, reusable React components, data analysis, and data quality management.
+The exercises introduce data visualization, interactive data tables, reusable React components, data analysis, and data quality management.
 
-Each assignment focuses on a different aspect of dashboard development, allowing students to gradually build the knowledge and technical skills required for their final dashboard project.
+Each assignment focuses on a different aspect of frontend development or data processing, providing practical experience with reusable components, interactive interfaces, and reliable data.
 
 Each exercise includes:
 
@@ -22,9 +22,9 @@ Each exercise includes:
 
 Data visualization helps users understand and interpret large amounts of information through graphical representations.
 
-In this exercise, students will work with a Star Wars character dataset and create interactive charts using React and Chart.js.
+In this exercise, you will work with a Star Wars character dataset and create interactive charts using React and Chart.js.
 
-Students will create a bar chart to compare character heights and a doughnut chart to visualize the distribution of characters across different height categories.
+You will create a bar chart to compare character heights and a doughnut chart to visualize the distribution of characters across different height categories.
 
 The exercise focuses on transforming raw data into meaningful and interactive visual representations.
 
@@ -59,9 +59,9 @@ The exercise focuses on transforming raw data into meaningful and interactive vi
 
 Dashboards frequently display large datasets in tabular formats. Users should be able to search, filter, and sort information to find relevant records efficiently.
 
-In this exercise, students will create an interactive data table using React and the provided Star Wars character dataset.
+In this exercise, you will create an interactive data table using React and the provided Star Wars character dataset.
 
-Students will implement search functionality, category-based filtering, sorting, result counts, and a reset mechanism to restore the original table view.
+You will implement search functionality, category-based filtering, sorting, result counts, and a reset mechanism to restore the original table view.
 
 The exercise focuses on managing user interactions and dynamically updating the displayed data.
 
@@ -97,9 +97,9 @@ The exercise focuses on managing user interactions and dynamically updating the 
 
 Dashboards use widgets to present important information in a concise and easily understandable format.
 
-In this exercise, students will create reusable dashboard components to display key performance indicators (KPIs), data completeness, and data availability.
+In this exercise, you will create reusable dashboard components to display key performance indicators (KPIs), data completeness, and data availability.
 
-Students will calculate the total number of characters, average character height, and tallest character from the provided dataset. They will also calculate data completeness and represent it using a progress bar.
+You will calculate the total number of characters, average character height, and tallest character from the provided dataset. They will also calculate data completeness and represent it using a progress bar.
 
 The exercise focuses on component reusability and presenting summarized information effectively.
 
@@ -138,9 +138,9 @@ Real-world datasets often contain missing values, invalid records, duplicate ent
 
 Before displaying information in a dashboard, it is important to ensure that the underlying data is accurate, consistent, and reliable.
 
-In this exercise, students will work with a modified Star Wars character dataset containing intentional data quality issues.
+In this exercise, you will work with a modified Star Wars character dataset containing intentional data quality issues.
 
-Students will identify missing and invalid values, remove duplicate records, normalize the dataset, and generate a data quality summary without modifying the original dataset.
+You will identify missing and invalid values, remove duplicate records, normalize the dataset, and generate a data quality summary without modifying the original dataset.
 
 Unlike the previous exercises, this assignment focuses entirely on JavaScript-based data processing and runs directly in the terminal using Node.js.
 
@@ -188,7 +188,7 @@ Unlike the previous exercises, this assignment focuses entirely on JavaScript-ba
 
 ## Overall Learning Outcomes
 
-After completing these four assignments, students will be able to:
+After completing these four assignments, you will be able to:
 
 - Build interactive frontend applications using React.
 - Create meaningful and responsive data visualizations.
